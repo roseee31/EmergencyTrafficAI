@@ -1,0 +1,29 @@
+timestamp,event,vehicle_type,road,action
+2026-02-05 21:41:57,SYSTEM,,,Started
+2026-02-05 21:42:55,SYSTEM,,,Started
+2026-02-05 21:49:11,SYSTEM,,,Started
+2026-02-05 21:49:16,SYSTEM,,,Started
+2026-02-05 21:51:36,SIGNAL,,,Restored Normal
+2026-02-05 22:08:00,SYSTEM,,,Started
+2026-02-05 22:08:54,DETECTION,Ambulance,Road C,Added to Queue
+2026-02-05 22:10:08,DETECTION,Ambulance,Road C,Added to Queue
+2026-02-05 22:11:49,DETECTION,Ambulance,Road C,Added to Queue
+2026-02-06 00:07:44,SYSTEM,,,Started
+2026-02-06 00:07:53,SYSTEM,,,Started
+2026-02-06 00:08:27,DETECTION,Ambulance,Road D,Added to Queue
+2026-02-06 00:08:30,DETECTION,Ambulance,Road B,Added to Queue
+2026-02-06 00:08:33,DETECTION,Ambulance,Road A,Added to Queue
+2026-02-06 00:08:36,DETECTION,Ambulance,Road B,Added to Queue
+2026-02-06 00:08:39,DETECTION,Ambulance,Road C,Added to Queue
+2026-02-06 00:08:43,DETECTION,Ambulance,Road C,Added to Queue
+2026-02-06 00:08:46,DETECTION,Ambulance,Road B,Added to Queue
+2026-02-06 00:08:49,DETECTION,Ambulance,Road A,Added to Queue
+2026-02-06 00:08:52,DETECTION,Ambulance,Road A,Added to Queue
+2026-02-06 00:08:58,DETECTION,Ambulance,Road A,Added to Queue
+2026-02-06 00:09:01,DETECTION,Ambulance,Road A,Added to Queue
+2026-02-06 00:09:04,DETECTION,Ambulance,Road C,Added to Queue
+2026-02-06 00:09:07,DETECTION,Ambulance,Road C,Added to Queue
+2026-02-06 00:09:10,DETECTION,Ambulance,Road A,Added to Queue
+2026-02-06 00:09:10,DETECTION,Ambulance,Road C,Added to Queue
+2026-02-06 00:09:13,DETECTION,Ambulance,Road C,Added to Queue
+2026-02-06 00:09:18,DETECTION,Ambulance,Road C,Added to Queue
